@@ -69,6 +69,7 @@ This is satire, not a medical product, scientific result, prophecy or hidden ins
 ## Obsidian links
 
 - [[ABSURDITY_LAYER]] — the full conversation and its analysis
+- [[ARTIFACT_042_FROM_STICK_FLUTES_TO_SAW_WAVES]] — companion humor artifact from the previous evening
 - [[THEORY_LAYER]] — consequence and proof boundaries
 - [[SELF_AWARENESS_LAYER]] — the observer's changing interpretation
 - [[SOFTWARE_SYSTEMS_LAYER]] — the source-code metaphor
