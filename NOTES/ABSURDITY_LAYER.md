@@ -76,6 +76,8 @@ public etiquette → cultural history → digital society → 2012
 
 The artifact itself is an observable consequence of that chain. No alternate universe is required.
 
+For a structured extension of this idea, see [[ABSURDITY_AS_CAUSAL_STRESS_TEST]] — humor as a conceptual stress test for causal reasoning, and the punchline as an intervention point.
+
 ## 6. Reader exercise
 
 Recall a conversation that became unexpectedly funny. Identify the initial expectation, the turn that changed its meaning, the emotional response, and what happened afterward. Consider an alternative response that might have changed the outcome. Do not treat coincidences as commands or hidden messages.
