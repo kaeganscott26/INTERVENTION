@@ -153,6 +153,14 @@ This layer studies the consequence of supernatural, spiritual, grief-based, symb
 
 ---
 
+### [[ABSURDITY_LAYER]]
+
+Humor is the observer recognizing an unexpected connection without confusing the joke with evidence. Follow [[ARTIFACT_041_ALL_REALITIES_RESERVED]] for the satirical archive.
+
+**Core current:** expectation → incongruity → reinterpretation → laughter → feedback.
+
+---
+
 ## 🏛️ Shared Reality and Society Layers
 
 These layers show how groups build rooms that individuals inherit.
@@ -259,6 +267,7 @@ Use this order when reading Ripple Theory as a framework rather than a story.
 15. [[SOFTWARE_SYSTEMS_LAYER]] — executable systems and digital consequence
 16. [[GEOMETRY_AS_CONSEQUENCE]] — the shape left by relation
 17. [[SUSHUPTI_BRIDGE]] — consciousness bridge / research territory
+18. [[ABSURDITY_LAYER]] — humor, incongruity and observer feedback
 
 ---
 
