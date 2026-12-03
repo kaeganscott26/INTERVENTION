@@ -108,6 +108,7 @@ Fine.
 ---
 
 - [[ARTIFACT_041_ALL_REALITIES_RESERVED]] — CERN satire, mock disclaimers, humor and causal consequence; see [[ABSURDITY_LAYER]].
+- [[ARTIFACT_042_FROM_STICK_FLUTES_TO_SAW_WAVES]] — Absurdity Layer companion; satirical music history, causal shortcuts and sound design.
 
 ---
 
