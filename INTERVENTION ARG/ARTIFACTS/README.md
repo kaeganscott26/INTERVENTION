@@ -107,6 +107,10 @@ Fine.
 
 ---
 
+- [[ARTIFACT_041_ALL_REALITIES_RESERVED]] — CERN satire, mock disclaimers, humor and causal consequence; see [[ABSURDITY_LAYER]].
+
+---
+
 ## 🧾 Current Field Notes
 
 These began as smaller `.txt` fragments and were converted into the shared artifact format during the polish pass.
