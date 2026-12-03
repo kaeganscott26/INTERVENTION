@@ -56,6 +56,12 @@ These are jokes and fictional premises. CERN announced a particle consistent wit
 
 The full comedy branch lives in [[ARTIFACT_041_ALL_REALITIES_RESERVED]].
 
+### 4.1. The previous night's comedy branch
+
+On December 1, a difficult evening gave way to a satirical history of music: the Big Bang, imaginary DMT juice, campfire drumming, stick flutes, horsehair violin bows, fictional Roswell fiber optics, binary code and finally two saw waves in FORGE Synth. The deliberately absurd causal shortcuts illustrate why a compelling story is not necessarily a valid causal model. The actual consequence was a change in conversational mood and, later, a new artifact.
+
+Read [[ARTIFACT_042_FROM_STICK_FLUTES_TO_SAW_WAVES]] as a companion to Artifact 041. Both are explicitly part of the humor and Absurdity Layer, not factual histories or scientific evidence.
+
 ## 5. Why humor belongs here
 
 Humor can arise when an expectation meets an incongruous interpretation that is recognized as playful. A joke changes the listener's model of a sentence without changing the physical event that produced it. Shared laughter can change mood, social connection and subsequent behavior; humor can also exclude or hurt. Context and consent matter.
@@ -85,6 +91,7 @@ Recall a conversation that became unexpectedly funny. Identify the initial expec
 - [[ZEPTOVERSE_RARE_DECAY_LAYER]] — actual particle-physics research
 - [[GEOMETRY_AS_CONSEQUENCE]] — the graph left by relationships
 - [[ARTIFACT_041_ALL_REALITIES_RESERVED]] — the comedy archive
+- [[ARTIFACT_042_FROM_STICK_FLUTES_TO_SAW_WAVES]] — music, invented causal bridges and humor as feedback
 - [[BOUNDARIES]] — fiction and reality remain distinct
 
 ## 8. Without the first ripple, there is no absurdity
