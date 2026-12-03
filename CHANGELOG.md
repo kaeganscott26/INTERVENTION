@@ -8,6 +8,31 @@ It records what changed, what it strengthened, and what the reader should know b
 
 ---
 
+## [2026-12-02] — 🔭 Three Research Currents: Entropic Time, Zeptoverse, Quantum Interference
+
+- **Scale:** Notes / External Physics Reference / Mathematical Comparison
+- **Type:** Research archive expansion, not story artifact or new proof
+- **New notes:** [[ENTROPIC_TIME_LAYER]], [[ZEPTOVERSE_RARE_DECAY_LAYER]], [[QUANTUM_INTERFERENCE_LAYER]], [[THREE_CURRENTS_CONVERGENCE]]
+- **New mathematical references:** [[BARONTINI_ENTROPIC_TIME_REFERENCE]], [[LHCb_RARE_DECAY_REFERENCE]], [[QUANTUM_AMPLITUDES_REFERENCE]], [[RESEARCH_CONVERGENCE_MATRIX]]
+
+### What changed
+
+Added three sourced research layers and a convergence map with Obsidian backlinks. Added Barontini's published entropic-time equations as separately attributed reference mathematics. Linked the LHCb rare-decay evidence and established quantum amplitude mathematics to existing Phase 07 limitations. Updated the layer index, equation index, glossary, Theory Layer, and Geometry as Consequence.
+
+### Concept strengthened
+
+**Convergence of research questions, not yet of equations:** internal ordering, indirect constraints on hidden interactions, and amplitude interference each demonstrate measurable effects of relational structure — but their quantities cannot be identified with one another without a new derivation.
+
+### Guardrail
+
+The cold-atom experiment does not prove cosmic time is emergent. LHCb's 3.2σ evidence is not a five-sigma discovery or new force. Willow's benchmark does not prove many worlds. Ripple Theory remains independently unverified and its Phase 07 failures stay visible.
+
+> The paths converge in a question, not yet in an equation.
+
+Reality remains reality.
+
+---
+
 ## [2026-07-07] — 🧩 ARTIFACT_037 added: The One If/Else
 
 - **Scale:** Artifact Archive / Software Systems Layer / Theory Layer

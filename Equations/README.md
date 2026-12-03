@@ -16,6 +16,17 @@ This is the mathematical research wing of [[INTERVENTION]]. It is **not** the fi
 6. [[PHASE_07_FINAL_AUDIT]] — results and failures, assumptions register, next experimental requirements.
 7. [[RESEARCH_GLOSSARY_AND_METHOD]] — symbols, methodological rules, and research provenance.
 
+## 🔭 External references — December 2026
+
+8. [[BARONTINI_ENTROPIC_TIME_REFERENCE]] — sourced entropic-time equations (1)–(6), not original Ripple Theory mathematics.
+9. [[LHCb_RARE_DECAY_REFERENCE]] — rare-decay branching fraction and experimental evidence standards.
+10. [[QUANTUM_AMPLITUDES_REFERENCE]] — quantum interference, measurement, entanglement, and Willow context.
+11. [[RESEARCH_CONVERGENCE_MATRIX]] — explicit three-way comparison, no asserted unification.
+
+Companion notes: [[ENTROPIC_TIME_LAYER]] · [[ZEPTOVERSE_RARE_DECAY_LAYER]] · [[QUANTUM_INTERFERENCE_LAYER]] · [[THREE_CURRENTS_CONVERGENCE]].
+
+---
+
 ## 🔎 Research status
 
 **Mathematically constructed:** non-spatial parameterized dynamics; entropy over distinguishable states; coupled normal modes; a statistical metric; graph distances; dynamical couplings; bounded conservative toy models under stated conditions.

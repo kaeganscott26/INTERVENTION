@@ -45,6 +45,20 @@ _Status: Methodological reference | Applies to all [[README|Equations]] notes_
 
 [[README]] · [[01_FOUNDATIONS_AND_COSMOLOGY]] · [[03_06_TIME_ENTROPY_AND_STRUCTURE]] · [[07_01_07_03_DYNAMICS]] · [[07_04_07_06_METRICS_AND_LOCALITY]] · [[07_07_DYNAMICAL_COUPLINGS]] · [[PHASE_07_FINAL_AUDIT]] · [[THEORY_LAYER]] · [[GEOMETRY_AS_CONSEQUENCE]]
 
+## 🔭 New external-study notation
+
+| Symbol | Meaning | Status |
+| --- | --- | --- |
+| \(\tau\) in Barontini reference | Constructed entropic time from observed subsystem entropy flow | External published analogue; **not** GR proper time or Ripple Theory's \(T\) |
+| \(S,\phi,\sigma\) in Barontini reference | Bright-sector entropy, analogue clock coordinate, selected time unit | Source-specific; \(\phi\) is **not** the repo's original spatial-emergence order parameter |
+| \(\Phi,\Lambda,H_{\mathrm{geom}}\) | Effective phase, entropy pump, reduced geometry Hamiltonian | Barontini's effective quantum equation |
+| \(\mathcal B\) | Branching fraction of a particle decay | Established particle-physics observable |
+| \(\alpha,\beta,c_x\) | Complex probability amplitudes | Quantum formalism; not the classical network coordinates |
+
+See [[BARONTINI_ENTROPIC_TIME_REFERENCE]], [[LHCb_RARE_DECAY_REFERENCE]], [[QUANTUM_AMPLITUDES_REFERENCE]], and [[RESEARCH_CONVERGENCE_MATRIX]]. **Reused symbols across papers do not establish equivalent physical variables.**
+
+---
+
 ## 🧬 Research independence
 
 Ripple Theory's mathematical track remains separate from the Beautiful Theory / Cathedral framework. Future comparisons must explicitly identify external assumptions and sources; no imported result is silently treated as an independent Ripple Theory derivation.

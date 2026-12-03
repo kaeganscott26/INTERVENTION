@@ -175,6 +175,14 @@ A dynamic-ripple model becomes weaker if better future observations keep support
 
 ---
 
+## 🔭 Research references — December 2026
+
+The scientific reference notes [[ENTROPIC_TIME_LAYER]], [[ZEPTOVERSE_RARE_DECAY_LAYER]], and [[QUANTUM_INTERFERENCE_LAYER]] meet in [[THREE_CURRENTS_CONVERGENCE]]. Their mathematical comparisons and caveats live in [[RESEARCH_CONVERGENCE_MATRIX]].
+
+They are not confirmations of this theory. Follow [[PHASE_07_FINAL_AUDIT]] before treating any possible connection as a physical result.
+
+---
+
 ## 3. ARG / story expression
 
 The ARG does not prove Ripple Theory.

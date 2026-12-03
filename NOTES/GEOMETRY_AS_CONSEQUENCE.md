@@ -210,6 +210,14 @@ That is circulation.
 
 ---
 
+## 🔭 Research crossings
+
+[[ENTROPIC_TIME_LAYER]] examines a *relational clock*, [[ZEPTOVERSE_RARE_DECAY_LAYER]] examines constraints from a rare outcome, and [[QUANTUM_INTERFERENCE_LAYER]] examines how amplitudes interfere. Their meeting point is [[THREE_CURRENTS_CONVERGENCE]] and their mathematical audit is [[RESEARCH_CONVERGENCE_MATRIX]].
+
+**None of these findings establishes that the universe has toroidal topology or that a statistical graph metric is physical space.** A common shape is not a common physical derivation.
+
+---
+
 ## 7. Guardrail
 
 This note is a speculative bridge.

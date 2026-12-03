@@ -225,6 +225,19 @@ Use it as research territory, not proof.
 
 ---
 
+## 🔭 New Research Crossroads — Three Currents (December 2026)
+
+Research notes belong here, **not** in the story artifact archive.
+
+- [[ENTROPIC_TIME_LAYER]] — Barontini's experimental internal clock; [[BARONTINI_ENTROPIC_TIME_REFERENCE]].
+- [[ZEPTOVERSE_RARE_DECAY_LAYER]] — LHCb's 3.2σ rare-decay evidence; [[LHCb_RARE_DECAY_REFERENCE]].
+- [[QUANTUM_INTERFERENCE_LAYER]] — quantum amplitudes, phase, and Willow; [[QUANTUM_AMPLITUDES_REFERENCE]].
+- [[THREE_CURRENTS_CONVERGENCE]] — where the ideas overlap and where the mathematics does **not** yet join; [[RESEARCH_CONVERGENCE_MATRIX]].
+
+**Research current:** independent study → explicit comparison → open mathematical question → falsifiable model or recorded failure.
+
+---
+
 ## 🧩 Layer Order by Scale
 
 Use this order when reading Ripple Theory as a framework rather than a story.
