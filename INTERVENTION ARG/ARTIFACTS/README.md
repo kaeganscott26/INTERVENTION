@@ -109,6 +109,7 @@ Fine.
 
 - [[ARTIFACT_041_ALL_REALITIES_RESERVED]] — CERN satire, mock disclaimers, humor and causal consequence; see [[ABSURDITY_LAYER]].
 - [[ARTIFACT_042_FROM_STICK_FLUTES_TO_SAW_WAVES]] — Absurdity Layer companion; satirical music history, causal shortcuts and sound design.
+- [[ARTIFACT_043_THE_TRUST]] — Season One, Episode One: Fully Local; fictional workplace graphic novella in which software architecture determines character, relationships and engineering comedy. See [[ABSURDITY_LAYER]] and [[SOFTWARE_SYSTEMS_LAYER]].
 
 ---
 
