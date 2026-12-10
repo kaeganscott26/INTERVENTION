@@ -241,6 +241,7 @@ Research notes belong here, **not** in the story artifact archive.
 - [[ZEPTOVERSE_RARE_DECAY_LAYER]] — LHCb's 3.2σ rare-decay evidence; [[LHCb_RARE_DECAY_REFERENCE]].
 - [[QUANTUM_INTERFERENCE_LAYER]] — quantum amplitudes, phase, and Willow; [[QUANTUM_AMPLITUDES_REFERENCE]].
 - [[THREE_CURRENTS_CONVERGENCE]] — where the ideas overlap and where the mathematics does **not** yet join; [[RESEARCH_CONVERGENCE_MATRIX]].
+- [[Theoretical_GeologicalTime_Layer]] — [geological time and cross-scale historical reconstruction](Theoretical_GeologicalTime_Layer.md): PETM, isotope physics, planetary biosignatures, cosmological records and the limits of identifying original causes.
 
 **Research current:** independent study → explicit comparison → open mathematical question → falsifiable model or recorded failure.
 
